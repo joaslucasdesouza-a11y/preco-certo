@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preço Certo: o kit de planilhas pra quem vende o que faz</title>
+<meta name="description" content="Descubra o preço certo de cada produto em 2 minutos: materiais, sua hora de trabalho, margem e taxas, tudo na conta. Planilhas prontas pra Excel e Google Planilhas.">
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1621902753454658');
+fbq('track','PageView');
+</script>
+<style>
+:root{--verde:#14532D;--verde2:#1B4332;--lima:#84CC16;--lima2:#A3E635;--claro:#F7F8F3;--texto:#1F2937;--cinza:#6B7280}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.55}
+img{max-width:100%;display:block}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(160deg,var(--verde) 0%,var(--verde2) 100%);color:#fff;padding:44px 0 52px;text-align:center}
+.selo{display:inline-block;background:rgba(132,204,22,.18);border:1px solid var(--lima);color:var(--lima2);font-size:13px;font-weight:700;letter-spacing:.4px;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-size:38px;line-height:1.12;font-weight:800;margin-bottom:16px}
+.hero h1 .hl{color:var(--lima2)}
+.hero p.sub{font-size:18px;color:#E7F5E9;max-width:540px;margin:0 auto 26px}
+.hero .capa{max-width:340px;margin:0 auto 28px;border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.btn{display:inline-block;background:var(--lima);color:#10240F;font-weight:800;font-size:19px;padding:18px 34px;border-radius:14px;text-decoration:none;box-shadow:0 10px 24px rgba(132,204,22,.35);transition:transform .15s}
+.btn:hover{transform:scale(1.03)}
+.hero .mini{margin-top:14px;font-size:14px;color:#CDEBCB}
+section{padding:52px 0}
+section.alt{background:var(--claro)}
+h2{font-size:28px;font-weight:800;color:var(--verde);text-align:center;margin-bottom:10px}
+.lead{text-align:center;color:var(--cinza);max-width:520px;margin:0 auto 34px;font-size:16px}
+.cards{display:grid;gap:16px}
+@media(min-width:640px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border:1px solid #E5E7EB;border-radius:16px;padding:24px 20px;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.card .ico{font-size:30px;margin-bottom:10px}
+.card h3{font-size:17px;color:var(--verde);margin-bottom:6px}
+.card p{font-size:15px;color:#4B5563}
+.kit-item{background:#fff;border:1px solid #E5E7EB;border-radius:16px;padding:22px;margin-bottom:16px}
+.kit-item h3{color:var(--verde);font-size:19px;margin-bottom:6px}
+.kit-item p{color:#4B5563;font-size:15px}
+.print{border-radius:14px;border:1px solid #E5E7EB;margin:22px auto;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.exemplo{background:#ECFDF5;border:1px solid #A7F3D0;border-radius:14px;padding:20px 22px;font-size:16px;color:#065F46;text-align:center}
+.passos{display:grid;gap:14px;counter-reset:passo}
+@media(min-width:640px){.passos{grid-template-columns:repeat(3,1fr)}}
+.passo{background:#fff;border-radius:16px;border:1px solid #E5E7EB;padding:22px;text-align:center}
+.passo .num{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--verde);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:10px}
+.passo p{font-size:15px;color:#4B5563}
+.bump-lista{display:grid;gap:14px}
+.bump{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px dashed var(--lima);border-radius:14px;padding:18px 20px}
+.bump h3{font-size:16px;color:var(--verde)}
+.bump p{font-size:14px;color:#4B5563;max-width:420px}
+.bump .preco{font-weight:800;color:var(--verde);white-space:nowrap;text-align:right}
+.bump .preco s{color:#9CA3AF;font-weight:400;font-size:14px;display:block}
+.sobre{display:flex;gap:20px;align-items:center;background:#fff;border:1px solid #E5E7EB;border-radius:16px;padding:24px;flex-wrap:wrap}
+.sobre img{width:110px;height:110px;border-radius:50%;object-fit:cover}
+.sobre .txt{flex:1;min-width:220px}
+.sobre h3{color:var(--verde);margin-bottom:6px}
+.sobre p{font-size:15px;color:#4B5563;margin-bottom:12px}
+.wa{display:inline-block;background:#22C55E;color:#fff;font-weight:700;padding:12px 22px;border-radius:10px;text-decoration:none;font-size:15px}
+.garantia{text-align:center}
+.garantia .selo-g{display:inline-block;background:var(--verde);color:#fff;font-weight:800;font-size:20px;padding:16px 28px;border-radius:14px;margin-bottom:16px}
+.garantia p{max-width:520px;margin:0 auto;color:#4B5563}
+.faq details{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:16px 20px;margin-bottom:12px}
+.faq summary{font-weight:700;color:var(--verde);cursor:pointer;font-size:16px}
+.faq p{margin-top:8px;color:#4B5563;font-size:15px}
+.final{background:var(--verde);color:#fff;text-align:center;padding:56px 0 90px}
+.final .preco-g{font-size:44px;font-weight:800;color:var(--lima2);margin:10px 0 20px}
+.final p{color:#D9F2D9;margin-bottom:8px}
+.rodape{font-size:13px;color:#9CA3AF;text-align:center;padding:22px 20px 110px}
+.barra{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #E5E7EB;box-shadow:0 -6px 20px rgba(0,0,0,.08);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:50}
+.barra .bp{font-weight:800;color:var(--verde);font-size:19px;line-height:1.1}
+.barra .bp small{display:block;font-size:12px;color:var(--cinza);font-weight:400}
+.barra a{background:var(--lima);color:#10240F;font-weight:800;padding:14px 22px;border-radius:10px;text-decoration:none;font-size:16px;white-space:nowrap}
+@media(min-width:760px){.barra{display:none}.rodape{padding-bottom:30px}.final{padding-bottom:56px}}
+.popup-fundo{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.popup{background:#fff;border-radius:18px;max-width:400px;width:100%;padding:30px 26px;text-align:center;position:relative}
+.popup h3{color:var(--verde);font-size:23px;margin-bottom:10px}
+.popup p{color:#4B5563;font-size:15px;margin-bottom:16px}
+.popup .cupom{font-size:26px;font-weight:800;letter-spacing:2px;color:var(--verde);background:#ECFDF5;border:2px dashed var(--lima);border-radius:10px;padding:12px;margin-bottom:16px}
+.popup button{background:var(--verde);color:#fff;border:none;font-weight:700;padding:13px 24px;border-radius:10px;cursor:pointer;font-size:15px;width:100%}
+.popup .fechar{position:absolute;top:10px;right:14px;background:none;border:none;font-size:22px;color:#9CA3AF;cursor:pointer;width:auto;padding:0}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="selo">PLANILHAS PRONTAS · EXCEL E GOOGLE PLANILHAS</span>
+    <h1>Você pode estar <span class="hl">pagando pra trabalhar.</span></h1>
+    <p class="sub">O Preço Certo calcula o preço de venda de cada produto com tudo na conta: materiais, embalagem, gás, a sua hora de trabalho, a sua margem e a taxa da maquininha. Em 2 minutos, sem achismo.</p>
+    <img class="capa" src="capa.jpg" alt="Preço Certo, kit de planilhas">
+    <a class="btn compra" href="https://influxpay.app/checkout/produto-498ef760723648149faf4e68c9fd3719">Quero precificar certo por R$ 14,90</a>
+    <p class="mini">Pagamento por Pix ou cartão · Acesso imediato · 7 dias de garantia</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>A conta que quase ninguém faz</h2>
+    <p class="lead">A maioria de quem vende o que faz coloca o preço no olho. E o prejuízo aparece só no fim do mês.</p>
+    <div class="cards">
+      <div class="card"><div class="ico">🎲</div><h3>Cobra no chute</h3><p>Olha o preço da concorrente, copia mais ou menos e torce pra sobrar alguma coisa no fim do mês.</p></div>
+      <div class="card"><div class="ico">⏰</div><h3>Esquece a própria hora</h3><p>Conta o material e a embalagem, mas trabalha de graça: o seu tempo nunca entra no preço.</p></div>
+      <div class="card"><div class="ico">📉</div><h3>Descobre tarde demais</h3><p>Vende bem, se mata de trabalhar e o dinheiro some. Sem conta, não dá pra saber onde foi parar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Olhe por dentro do kit</h2>
+    <p class="lead">Três planilhas que trabalham juntas, prontas pra usar no celular ou no computador.</p>
+    <div class="kit-item"><h3>1. Precificação</h3><p>A ficha técnica completa de cada produto: quanto você usa de cada material, quanto o pacote custa, seu tempo de preparo e sua hora de trabalho. Ela devolve o custo real, o preço com a sua margem, o preço final já com a taxa da maquininha e o seu lucro por unidade.</p></div>
+    <img class="print" src="print-planilha.png" alt="Planilha de precificação do Preço Certo preenchida">
+    <div class="exemplo">Exemplo real da planilha: um produto com R$ 21,95 de materiais e 1 hora de trabalho tem custo de R$ 43,95 e preço de venda de <strong>R$ 77,11</strong>, com lucro de <strong>R$ 29,30</strong> por unidade.</div>
+    <div class="kit-item" style="margin-top:16px"><h3>2. Controle de Pedidos</h3><p>Quem pediu, o que pediu, quanto já pagou de sinal, quanto falta receber e o dia da entrega. Nada de encomenda perdida no caderno.</p></div>
+    <div class="kit-item"><h3>3. Fluxo de Caixa</h3><p>Entradas e saídas do mês em uma tela só, com o saldo acumulado e o resultado real: quanto entrou, quanto saiu e quanto sobrou.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <p class="lead">Sem curso, sem fórmula decorada e sem complicação.</p>
+    <div class="passos">
+      <div class="passo"><span class="num">1</span><p>Baixe e abra no celular ou no computador, no Excel ou no Google Planilhas gratuito.</p></div>
+      <div class="passo"><span class="num">2</span><p>Digite os seus custos nas células amarelas. O resto a planilha calcula sozinha.</p></div>
+      <div class="passo"><span class="num">3</span><p>Veja o preço certo na hora, com o seu lucro por unidade na tela.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>No checkout, você ainda pode adicionar</h2>
+    <p class="lead">Três complementos por R$ 7,90 cada, pra deixar a gestão completa.</p>
+    <div class="bump-lista">
+      <div class="bump"><div><h3>Controle de Estoque</h3><p>Saiba o que você tem, o que está acabando e quanto dinheiro está parado na prateleira.</p></div><div class="preco"><s>R$ 12,00</s>R$ 7,90</div></div>
+      <div class="bump"><div><h3>Controle do MEI</h3><p>Acompanhe o faturamento mês a mês e nunca estoure o limite anual sem perceber.</p></div><div class="preco"><s>R$ 12,00</s>R$ 7,90</div></div>
+      <div class="bump"><div><h3>Fichas Prontas</h3><p>5 receitas com o preço já calculado: bolo de chocolate, cento de brigadeiro, coxinha, bolo no pote e amigurumi.</p></div><div class="preco"><s>R$ 12,00</s>R$ 7,90</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Quem está por trás</h2>
+    <div class="sobre">
+      <img src="joas.jpg" alt="Joás Lucas">
+      <div class="txt">
+        <h3>Joás Lucas</h3>
+        <p>Produtor digital de Pará de Minas, MG. Crio ferramentas práticas e diretas pra quem empreende com as próprias mãos e quer profissionalizar o negócio sem complicar.</p>
+        <a class="wa" href="https://wa.me/5537998084324">Falar no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt garantia">
+  <div class="wrap">
+    <div class="selo-g">🛡️ 7 dias de garantia incondicional</div>
+    <p>Se o Preço Certo não servir pra você, basta pedir o reembolso dentro de 7 dias e devolvemos cada centavo, sem perguntas e sem burocracia. O risco é todo nosso.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <p class="lead"> </p>
+    <details><summary>Funciona no celular?</summary><p>Sim. As planilhas abrem no aplicativo gratuito do Google Planilhas ou no Excel do celular, e também no computador.</p></details>
+    <details><summary>Preciso saber mexer em planilha?</summary><p>Não. Você só digita os seus números nas células amarelas. Todas as contas acontecem sozinhas, e a aba "Comece por Aqui" explica tudo em linguagem simples.</p></details>
+    <details><summary>Serve pro que eu vendo?</summary><p>Serve para qualquer produto com custo de material e tempo de preparo: doces, salgados, bolos, marmitas, artesanato, crochê, costura e muito mais.</p></details>
+    <details><summary>Como recebo o acesso?</summary><p>Assim que o pagamento é confirmado, você recebe o acesso por e-mail, com os arquivos prontos pra baixar e usar.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional: é só pedir e o reembolso é total.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <p>Preço Certo: precificação, pedidos e caixa em planilhas prontas.</p>
+    <div class="preco-g">R$ 14,90</div>
+    <a class="btn compra" href="https://influxpay.app/checkout/produto-498ef760723648149faf4e68c9fd3719">Quero o meu Preço Certo</a>
+    <p style="margin-top:16px">Compra protegida pela garantia de 7 dias · Pix ou cartão</p>
+  </div>
+</section>
+
+<div class="rodape">Preço Certo · Um produto de Joás Lucas · Suporte pelo WhatsApp (37) 99808-4324</div>
+
+<div class="barra">
+  <div class="bp">R$ 14,90<small>Preço Certo · Pix ou cartão</small></div>
+  <a class="compra" href="https://influxpay.app/checkout/produto-498ef760723648149faf4e68c9fd3719">Quero o meu</a>
+</div>
+
+<div class="popup-fundo" id="popup">
+  <div class="popup">
+    <button class="fechar" id="fecharPop">×</button>
+    <h3>Espera, tem desconto pra você</h3>
+    <p>Use o cupom abaixo no checkout e pague R$ 9,90 no Preço Certo. É só copiar e aplicar no campo de cupom.</p>
+    <div class="cupom">PRECO5</div>
+    <button id="copiarCupom">Copiar cupom e ir pro checkout</button>
+  </div>
+</div>
+
+<script>
+document.querySelectorAll('a.compra').forEach(function(a){
+  a.addEventListener('click',function(){ if(window.fbq){ fbq('track','InitiateCheckout'); } });
+});
+var popupMostrado=false;
+function mostrarPopup(){ if(popupMostrado) return; popupMostrado=true; document.getElementById('popup').style.display='flex'; }
+document.addEventListener('mouseleave',function(e){ if(e.clientY<=0) mostrarPopup(); });
+setTimeout(mostrarPopup, 45000);
+document.getElementById('fecharPop').addEventListener('click',function(){ document.getElementById('popup').style.display='none'; });
+document.getElementById('copiarCupom').addEventListener('click',function(){
+  if(navigator.clipboard){ navigator.clipboard.writeText('PRECO5'); }
+  if(window.fbq){ fbq('track','InitiateCheckout'); }
+  window.location.href='https://influxpay.app/checkout/produto-498ef760723648149faf4e68c9fd3719';
+});
+</script>
+</body>
+</html>
